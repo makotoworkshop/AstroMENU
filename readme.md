@@ -1,3 +1,14 @@
+Ce Menu pour mame a été « vibecodé » avec claude en décembre 2026. Je le place donc dans le domaine public.
+
+Il a été spécifiquement pensé pour être utilisé sur un écran cathodique dans une résolution assez petite (320x240 optimale), d'où son aspect pixelisé.
+L'AstroMENU est inspiré d'AdvanceMENU d'Andrea Mazzoleni pour ce qui est du look et des filtres de liste de jeux, mais en rendant l'usage plus ergonomique.
+
+En effet, pour manipuler le menu il suffit de 5 boutons. 4 pour faire apparaître des volets depuis les rebords de l'écran et un pour valider les changements importants. On peut donc tâtonner dans le menu avec les 4 boutons sans danger.
+
+La motivation première à ce menu était de pouvoir lister et trier facilement les jeux dans la liste, afin de s'y retrouver rapidement.
+C'est ce qu'on fera avec l'arborescence du volet de gauche et les filtres du volet du haut. Les deux autres volets sont là pour des opérations un peu plus techniques.
+
+
 ![Une capture d'écran du menu](AstroMenu.png "")
 
 
