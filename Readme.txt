@@ -1,3 +1,5 @@
+![de:hub.de-Projekt](AstroMenu.png)
+
 ####################
 # installer pygame #
 ####################
