@@ -9,8 +9,8 @@ La motivation première à ce menu était de pouvoir lister et trier facilement 
 C'est ce qu'on fera avec l'arborescence du volet de gauche et les filtres du volet du haut. Les deux autres volets sont là pour des opérations un peu plus techniques.
 
 
-![Une capture d'écran du menu](AstroMenu.png "")
-
+![Une capture d'écran du menu, en mode horizontal 4/3](AstroMenu_yoko.png "")
+![Une capture d'écran du menu en mode vertical 3/4](AstroMenu_tate.png "")
 
 # installer pygame
 
