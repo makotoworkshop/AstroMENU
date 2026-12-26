@@ -73,13 +73,12 @@ AstroMenu/menu.sh
 
 	/home/arcade/AstroMenu/menu_astro16.py --snaps /home/arcade/.advance/snap --titles /home/arcade/.advance/titles/
 
-Il faut éditer aussi menu_astro16.py pour indiquer le chemin de l'émulateur, dans le cas présent : /home/arcade/.advance/mame64_0208
+Il faut éditer aussi menu_astroXX.py pour indiquer le chemin de l'émulateur, dans le cas présent : /home/arcade/.advance/mame64_0208
 
 	EMULATORS = [
 	    ("Mame 0208", "/home/arcade/.advance/mame64_0208", "-record %s.inp",
-	     "mame64_0208_games.csv"),
+	     "mame64_0208_games.csv", "-ror", ""),
 	]
-
 
 # Utilisation 
 
