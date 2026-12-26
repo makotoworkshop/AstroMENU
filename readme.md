@@ -8,9 +8,19 @@ En effet, pour manipuler le menu il suffit de 5 boutons. 4 pour faire apparaîtr
 La motivation première à ce menu était de pouvoir lister et trier facilement les jeux dans la liste, afin de s'y retrouver rapidement.
 C'est ce qu'on fera avec l'arborescence du volet de gauche et les filtres du volet du haut. Les deux autres volets sont là pour des opérations un peu plus techniques.
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="AstroMenu_yoko.png" width="300" alt="Description 1" /><br />
+      <em>Une capture d'écran du menu, en mode horizontal 4/3</em>
+    </td>
+    <td align="center">
+      <img src="AstroMenu_tate.png" width="300" alt="Description 2" /><br />
+      <em>Une capture d'écran du menu en mode vertical 3/4</em>
+    </td>
+  </tr>
+</table>
 
-![Une capture d'écran du menu, en mode horizontal 4/3](AstroMenu_yoko.png "")
-![Une capture d'écran du menu en mode vertical 3/4](AstroMenu_tate.png "")
 
 # installer pygame
 
