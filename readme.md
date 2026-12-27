@@ -1,4 +1,4 @@
-Ce Menu pour mame a été « vibecodé » avec claude en décembre 2026. Je le place donc dans le domaine public.
+Ce Menu pour mame a été « vibecodé » avec claude en décembre 2026. Je le place dans le domaine public.
 
 Il a été spécifiquement pensé pour être utilisé sur un écran cathodique dans une résolution assez petite (320x240 optimale), d'où son aspect pixelisé.
 L'AstroMENU est inspiré d'AdvanceMENU d'Andrea Mazzoleni pour ce qui est du look et des filtres de liste de jeux, mais en rendant l'usage plus ergonomique.
