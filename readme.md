@@ -8,7 +8,6 @@ En effet, pour manipuler le menu il suffit de 5 boutons. 4 pour faire apparaîtr
 La motivation première à ce menu était de pouvoir lister et trier facilement les jeux dans la liste, afin de s'y retrouver rapidement.
 C'est ce qu'on fera avec l'arborescence du volet de gauche et les filtres du volet du haut. Les deux autres volets sont là pour des opérations un peu plus techniques.
 
-La documentation a été rédigée par le robot, elle est imparfaite, je la réviserais moi-même plus tard.
 <table>
   <tr>
     <td align="center">
@@ -21,6 +20,7 @@ La documentation a été rédigée par le robot, elle est imparfaite, je la rév
     </td>
   </tr>
 </table>
+La documentation a été rédigée par le robot, elle est imparfaite, je la réviserais moi-même plus tard.
 
 
 # installer pygame
