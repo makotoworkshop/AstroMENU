@@ -20,8 +20,15 @@ C'est ce qu'on fera avec l'arborescence du volet de gauche et les filtres du vol
     </td>
   </tr>
 </table>
-La documentation a été rédigée par le robot, elle est imparfaite, je la réviserais moi-même plus tard.
 
+Suggestion de configuration du stick arcade :
+
+![alt text](panel_sega.jpg)
+
+La documentation a été rédigée par le robot, elle est imparfaite, je la réviserais moi-même plus tard.
+En attendant voici la vidéo de démonstration :
+
+[![Watch the video](vignette_video.png)](https://peertube.makotoworkshop.org/w/b1dJmG7H1VBQVXZhANiLiw)
 
 # installer pygame
 
