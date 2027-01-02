@@ -28,7 +28,7 @@ Suggestion de configuration du stick arcade :
 La documentation a été rédigée par le robot, elle est imparfaite, je la réviserais moi-même plus tard.
 En attendant voici la vidéo de démonstration :
 
-[![Watch the video](vignette_video.png)](https://peertube.makotoworkshop.org/w/b1dJmG7H1VBQVXZhANiLiw)
+[![Watch the video](vignette_video.png)](https://peertube.makotoworkshop.org/w/kZGPmZXFzEB4qAvYYcp5RV)
 
 # installer pygame
 
